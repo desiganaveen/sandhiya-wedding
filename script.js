@@ -109,7 +109,7 @@ $("galleryImage").addEventListener("click", () => {
 $("closeLightbox").addEventListener("click", () => $("lightbox").classList.remove("open"));
 $("lightbox").addEventListener("click", e => { if (e.target === $("lightbox")) $("lightbox").classList.remove("open"); });
 
-// Music requires a user tap and a file named assets/wedding-music.mp3
+// Music requires a user tap and a file named wedding-music.mp3
 const audio = $("bgMusic");
 $("musicBtn").addEventListener("click", async () => {
   try {
