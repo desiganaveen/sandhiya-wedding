@@ -10,22 +10,21 @@
 </head>
 <body>
   <div class="preloader temple-opening" id="welcome">
-    <div class="temple-scene" aria-hidden="true">
-      <div class="temple-glow"></div><div class="temple-gopuram">ॐ</div>
-      <div class="temple-steps"></div>
-      <div class="temple-door door-left"><span>❀</span><i>✥</i></div>
-      <div class="temple-door door-right"><span>❀</span><i>✥</i></div>
+    <div class="real-temple-reveal"></div>
+    <div class="real-doorway" aria-hidden="true">
+      <div class="real-door real-door-left"></div>
+      <div class="real-door real-door-right"></div>
     </div>
-    <div class="opening-copy">
-    <div class="welcome-ornament">❦</div>
-    <p class="eyebrow tamil">ஸ்ரீ செல்வி அம்மன் துணை</p>
-    <p class="eyebrow">THE WEDDING INVITATION</p>
-    <h1>N. Sandhiya <span>♥</span><br>S. Chithravel</h1>
-    <p class="welcome-date">08 · 02 · 2027</p>
-    <button class="gold-button" id="enterBtn">ENTER INVITATION <span>✦</span></button>
-    <p class="small-note">With the blessings of our families</p>
+    <div class="real-door-copy">
+      <p class="eyebrow tamil">ஸ்ரீ செல்வி அம்மன் துணை</p>
+      <p class="eyebrow">A TRADITIONAL WEDDING INVITATION</p>
+      <h1>N. Sandhiya <span>♥</span><br>S. Chithravel</h1>
+      <p class="welcome-date">MONDAY · 08 FEBRUARY 2027</p>
+      <p class="door-venue">Arulmigu Sivan Thirukovil · Devarsolai, Gudalur</p>
     </div>
-    <div class="corner corner-left">❧</div><div class="corner corner-right">❧</div>
+    <button class="gold-button real-enter" id="enterBtn">✦ &nbsp; OPEN TEMPLE DOORS &nbsp; ✦</button>
+    <p class="real-hint">TAP TO ENTER THE WEDDING INVITATION</p>
+    <div class="real-dust" id="realDust"></div>
   </div>
 
   <header class="topbar">
@@ -35,10 +34,13 @@
       <a href="#couple">The Couple</a><a href="#invitation">Invitation</a><a href="#events">Events</a>
       <a href="#gallery">Gallery</a><a href="#venue">Venue</a>
     </nav>
-    <div class="top-actions"><button class="story-button" id="storyToggle" aria-label="Pause cinematic playback">Ⅱ <span>Pause story</span></button>
-    <button class="music-button" id="musicBtn" aria-label="Toggle music">♫ <span id="musicLabel">Music off</span></button></div>
+    <div class="top-actions">
+      <button class="story-button" id="storyToggle">Ⅱ <span>Pause story</span></button>
+      <button class="music-button" id="musicBtn" aria-label="Toggle music">♫ <span id="musicLabel">Music off</span></button>
+    </div>
   </header>
 
+  <div class="story-progress"><span id="storyProgress"></span></div>
   <main>
     <section class="hero" id="home">
       <div class="hero-overlay"></div>
@@ -148,9 +150,8 @@
   </main>
 
   <footer>MADE WITH LOVE · N. SANDHIYA & S. CHITHRAVEL · 2027</footer>
-  <div class="story-progress"><span id="storyProgress"></span></div>
   <audio id="bgMusic" loop preload="none"><source src="assets/wedding-music.mp3" type="audio/mpeg"></audio>
   <div class="lightbox" id="lightbox"><button id="closeLightbox" aria-label="Close">×</button><img id="lightboxImage" alt="Gallery full view"></div>
   <script src="script.js"></script>
 </body>
-          </html>
+</html>
