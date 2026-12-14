@@ -109,13 +109,34 @@ $("galleryImage").addEventListener("click", () => {
 $("closeLightbox").addEventListener("click", () => $("lightbox").classList.remove("open"));
 $("lightbox").addEventListener("click", e => { if (e.target === $("lightbox")) $("lightbox").classList.remove("open"); });
 
-// Music requires a user tap and a file named assets/wedding-music.mp3
+// Background Music Auto Play
 const audio = $("bgMusic");
-$("musicBtn").addEventListener("click", async () => {
-  try {
-    if (audio.paused) { await audio.play(); $("musicLabel").textContent = "Music on"; }
-    else { audio.pause(); $("musicLabel").textContent = "Music off"; }
-  } catch (err) { $("musicLabel").textContent = "Add music file"; }
+const musicBtn = $("musicBtn");
+const musicLabel = $("musicLabel");
+
+// Try playing music when website opens
+window.addEventListener("load", async () => {
+    try {
+        await audio.play();
+        musicLabel.textContent = "Music on";
+    } catch (err) {
+        musicLabel.textContent = "Tap to Play";
+    }
+});
+
+// Music On / Off Button
+musicBtn.addEventListener("click", async () => {
+    try {
+        if (audio.paused) {
+            await audio.play();
+            musicLabel.textContent = "Music on";
+        } else {
+            audio.pause();
+            musicLabel.textContent = "Music off";
+        }
+    } catch (err) {
+        musicLabel.textContent = "Tap to Play";
+    }
 });
 
 // Scroll reveal
