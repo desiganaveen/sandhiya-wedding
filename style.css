@@ -74,7 +74,7 @@ body.cinematic main>section{scroll-margin-top:68px}
     flex: 0 1 760px;
     width: min(76vw, 760px);
     height: auto;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 10 / 16;
     min-height: 0;
     padding: 10px;
     display: flex;
