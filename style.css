@@ -74,7 +74,7 @@ body.cinematic main>section{scroll-margin-top:68px}
     flex: 0 1 760px;
     width: min(76vw, 760px);
     height: auto;
-    aspect-ratio: 10 / 16;
+    aspect-ratio: 9 / 16;
     min-height: 0;
     padding: 10px;
     display: flex;
@@ -135,7 +135,7 @@ body.cinematic main>section{scroll-margin-top:68px}
         flex: 1 1 auto;
         width: calc(100vw - 112px);
         max-width: 620px;
-        aspect-ratio: 4 / 3;
+        aspect-ratio: 9 / 16;
         padding: 7px;
     }
     .gallery-stage .gallery-placeholder {
